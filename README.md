@@ -48,7 +48,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/9b266103-e1da-4f93-b7a5-916e523fd14b" />
 
-<img width="1075" height="658" alt="image" src="https://github.com/user-attachments/assets/4ac973c2-1fdf-4af2-9170-d48a68cfc552" />
+<img width="785" height="1280" alt="image" src="https://github.com/user-attachments/assets/bfa873b4-bc13-444f-afa5-b3d8fb19d796" />
+
 
 ### TABULATION:
 
@@ -61,10 +62,12 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="644" height="330" alt="image" src="https://github.com/user-attachments/assets/bff30b0a-c276-4bd8-8798-230a3bebd0b4" />
 
-<img width="940" height="558" alt="image" src="https://github.com/user-attachments/assets/c061b815-c3f3-4d69-874d-a539c1bdf779" />
+<img width="803" height="1280" alt="image" src="https://github.com/user-attachments/assets/7070d684-2c69-4e69-a2b4-bf7a52be33b9" />
+
 
 **PRACTICAL GRAPH**
-<img width="1089" height="1529" alt="image" src="https://github.com/user-attachments/assets/944f9cf0-e11b-4bb1-8507-70c539b4d486" />
+<img width="918" height="1280" alt="image" src="https://github.com/user-attachments/assets/dfef4d26-59b5-45f7-8b41-6a44b57e4ff7" />
+
 
 **SIMULATED OUTPUT**
 <img width="1917" height="866" alt="Screenshot 2026-10-29 124619" src="https://github.com/user-attachments/assets/15e3cea2-5f3b-4784-bedc-c9f41f54ef45" />
@@ -74,7 +77,10 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 <img width="673" height="356" alt="image" src="https://github.com/user-attachments/assets/677abdb4-c856-4d60-a6cf-d48b23a6e4a3" />
 
-<img width="1058" height="565" alt="image" src="https://github.com/user-attachments/assets/fe6f7453-8d14-4388-a0e4-13dcd6705bab" />
+<img width="585" height="686" alt="image" src="https://github.com/user-attachments/assets/f86ef31c-821f-4f0e-875f-2f101a5d90c3" />
+
+<img width="768" height="1280" alt="image" src="https://github.com/user-attachments/assets/aaf5d399-45e5-40d0-b158-b6159e7e81eb" />
+
 
 ### TABULATION:
 
@@ -87,7 +93,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 <img width="940" height="1080" alt="image" src="https://github.com/user-attachments/assets/079984a9-bc54-4b2a-b4ee-e15aaf81e312" />
 
 **PRACTICAL GRAPH**
-<img width="947" height="1329" alt="image" src="https://github.com/user-attachments/assets/97e84b51-d04b-407e-91ff-233cfbeda76e" />
+<img width="791" height="1280" alt="image" src="https://github.com/user-attachments/assets/81de6ec2-6eed-4a18-a2f3-3ec5017e4a07" />
+
 
 **SIMULATED OUTPUT**
 <img width="1600" height="763" alt="image" src="https://github.com/user-attachments/assets/30ed7a72-5ce9-48d7-89c3-bfc981588e6e" />
